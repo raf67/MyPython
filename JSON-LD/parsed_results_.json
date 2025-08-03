@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "richardfrancis.info",
+  "description": "richardfrancis.info",
+  "url": "https://richardfrancis.info/MyPython/parsed_results_.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2023-11-12T11:26:31.752788",
+  "identifier": "parsed_results_",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

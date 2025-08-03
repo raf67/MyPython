@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Load the wave file",
+  "description": "```python\n!pip install mutagen",
+  "url": "https://richardfrancis.info/MyPython/ossie_music_test.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2023-11-17T14:35:39.464727",
+  "identifier": "ossie_music_test",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

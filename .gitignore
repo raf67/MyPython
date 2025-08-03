@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# API Keys and credentials
+*.key
+*_key.txt
+credentials.json
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc

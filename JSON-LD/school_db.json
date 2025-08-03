@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Insert list",
+  "description": "Insert list",
+  "url": "https://richardfrancis.info/MyPython/school_db.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2023-11-09T11:39:20.887076",
+  "identifier": "school_db",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

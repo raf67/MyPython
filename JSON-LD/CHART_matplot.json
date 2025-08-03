@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "both fully working",
+  "description": "both fully working",
+  "url": "https://richardfrancis.info/MyPython/CHART_matplot.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2023-11-14T15:58:05.290326",
+  "identifier": "CHART_matplot",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

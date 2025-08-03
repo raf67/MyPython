@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "future warning!",
+  "description": "future warning!",
+  "url": "https://richardfrancis.info/MyPython/UPDATE_sql.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2023-11-14T00:39:12.639172",
+  "identifier": "UPDATE_sql",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

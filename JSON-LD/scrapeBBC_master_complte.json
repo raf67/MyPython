@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "scrapeBBC_master_complte",
+  "description": "scrapeBBC_master_complte",
+  "url": "https://richardfrancis.info/MyPython/scrapeBBC_master_complte.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2023-11-12T04:03:05.539489",
+  "identifier": "scrapeBBC_master_complte",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

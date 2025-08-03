@@ -1,0 +1,21 @@
+-- Assuming your table is named "results" with columns: hometeam, homescore, awayscore, awayteam
+
+-- Calculate points
+UPDATE results
+SET points = CASE
+    WHEN hometeam = winner THEN 3
+    WHEN winner IS NULL THEN 1
+    ELSE 0
+END;
+
+-- Calculate goals
+UPDATE results
+SET goals_scored = homescore,
+    goals_conceded = awayscore
+WHERE hometeam = winner OR winner IS NULL;
+
+-- Calculate wins, losses, and draws
+UPDATE results
+SET win = CASE WHEN hometeam = winner THEN 1 ELSE 0 END,
+    lose = CASE WHEN winner IS NOT NULL AND hometeam <> winner THEN 1 ELSE 0 END,
+    draw = CASE WHEN winner IS NULL THEN 1 ELSE 0 END;

@@ -1,0 +1,71 @@
+<?php
+$dir = 'C:/Users/user/MyPython'; // Or './MyPython' if it's a subfolder of htdocs
+
+// Check if a file download is requested FIRST
+if (isset($_GET['file'])) {
+    $requestedFile = basename($_GET['file']); // Sanitize input to prevent directory traversal
+    $filePath = $dir . '/' . $requestedFile;
+
+    // Ensure the file exists within the intended directory
+    if (file_exists($filePath) && is_file($filePath)) {
+        header('Content-Type: application/octet-stream');
+        header('Content-Disposition: attachment; filename="' . $requestedFile . '"');
+        readfile($filePath);
+        exit; // Important: Stop script execution after sending the file
+    } else {
+        // File not found or not a regular file
+        header("HTTP/1.0 404 Not Found");
+        echo "File not found.";
+        exit;
+    }
+}
+
+// If no file download is requested, proceed to display the directory contents
+$files = scandir($dir);
+
+echo '<h1>File Manager</h1>';
+
+if (is_array($files)) {
+    $categorizedFiles = [];
+    foreach ($files as $file) {
+        if ($file != '.' && $file != '..') {
+            $fullPath = $dir . '/' . $file;
+            if (is_file($fullPath)) {
+                $extension = pathinfo($file, PATHINFO_EXTENSION);
+                if (empty($extension)) {
+                    $extension = 'No Extension'; // For files without an extension
+                }
+                if (!isset($categorizedFiles[$extension])) {
+                    $categorizedFiles[$extension] = [];
+                }
+                $categorizedFiles[$extension][] = $file;
+            } elseif (is_dir($fullPath)) {
+                // You might want to categorize directories separately or link to them
+                // For now, let's put them under a 'Directories' category
+                if (!isset($categorizedFiles['Directories'])) {
+                    $categorizedFiles['Directories'] = [];
+                }
+                $categorizedFiles['Directories'][] = $file;
+            }
+        }
+    }
+
+    // Sort extensions alphabetically
+    ksort($categorizedFiles);
+
+    // Output the categorized list
+    foreach ($categorizedFiles as $extension => $fileList) {
+        echo '<h2>' . htmlspecialchars(strtoupper($extension)) . '</h2>'; // Heading for each extension
+        echo '<ul>';
+        sort($fileList); // Sort files within each category alphabetically
+        foreach ($fileList as $file) {
+            echo '<li><a href="?file=' . urlencode($file) . '">' . htmlspecialchars($file) . '</a></li>';
+        }
+        echo '</ul>';
+    }
+
+} else {
+    echo '<li>Error: Could not open directory or directory does not exist.</li>';
+    echo '<li>Please ensure "' . htmlspecialchars($dir) . '" is a valid and readable path.</li>';
+}
+?>

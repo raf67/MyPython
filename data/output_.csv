@@ -1,0 +1,110 @@
+ id               home_team  home_score  aways_core               away_team resul_tdate
+  1                 Burnley           1           3             Aston Villa  2023-08-27
+  2        Sheffield United           1           2         Manchester City  2023-08-27
+  3        Newcastle United           1           2               Liverpool  2023-08-27
+  4         AFC Bournemouth           0           2       Tottenham Hotspur  2023-08-26
+  5                 Arsenal           2           2                  Fulham  2023-08-26
+  6               Brentford           1           1          Crystal Palace  2023-08-26
+  7                 Everton           0           1 Wolverhampton Wanderers  2023-08-26
+  8       Manchester United           3           2       Nottingham Forest  2023-08-26
+  9  Brighton & Hove Albion           1           3         West Ham United  2023-08-26
+ 10                 Chelsea           3           0              Luton Town  2023-08-25
+ 11          Crystal Palace           0           1                 Arsenal  2023-08-21
+ 12             Aston Villa           4           0                 Everton  2023-08-20
+ 13         West Ham United           3           1                 Chelsea  2023-08-20
+ 14                  Fulham           0           3               Brentford  2023-08-19
+ 15               Liverpool           3           1         AFC Bournemouth  2023-08-19
+ 16 Wolverhampton Wanderers           1           4  Brighton & Hove Albion  2023-08-19
+ 17       Tottenham Hotspur           2           0       Manchester United  2023-08-19
+ 18         Manchester City           1           0        Newcastle United  2023-08-19
+ 19       Nottingham Forest           2           1        Sheffield United  2023-08-18
+ 20       Manchester United           1           0 Wolverhampton Wanderers  2023-08-14
+ 21               Brentford           2           2       Tottenham Hotspur  2023-08-13
+ 22                 Chelsea           1           1               Liverpool  2023-08-13
+ 23                 Arsenal           2           1       Nottingham Forest  2023-08-12
+ 24         AFC Bournemouth           1           1         West Ham United  2023-08-12
+ 25  Brighton & Hove Albion           4           1              Luton Town  2023-08-12
+ 26                 Everton           0           1                  Fulham  2023-08-12
+ 27        Sheffield United           0           1          Crystal Palace  2023-08-12
+ 28        Newcastle United           5           1             Aston Villa  2023-08-12
+ 29                 Burnley           0           3         Manchester City  2023-08-11
+ 30             Aston Villa           6           1  Brighton & Hove Albion  2023-09-30
+ 31         AFC Bournemouth           0           4                 Arsenal  2023-09-30
+ 32                 Everton           1           2              Luton Town  2023-09-30
+ 33       Manchester United           0           1          Crystal Palace  2023-09-30
+ 34        Newcastle United           2           0                 Burnley  2023-09-30
+ 35         West Ham United           2           0        Sheffield United  2023-09-30
+ 36 Wolverhampton Wanderers           2           1         Manchester City  2023-09-30
+ 37       Tottenham Hotspur           2           1               Liverpool  2023-09-30
+ 38                 Arsenal           2           2       Tottenham Hotspur  2023-09-24
+ 39  Brighton & Hove Albion           3           1         AFC Bournemouth  2023-09-24
+ 40                 Chelsea           0           1             Aston Villa  2023-09-24
+ 41               Liverpool           3           1         West Ham United  2023-09-24
+ 42        Sheffield United           0           8        Newcastle United  2023-09-24
+ 43          Crystal Palace           0           0                  Fulham  2023-09-23
+ 44              Luton Town           1           1 Wolverhampton Wanderers  2023-09-23
+ 45         Manchester City           2           0       Nottingham Forest  2023-09-23
+ 46               Brentford           1           3                 Everton  2023-09-23
+ 47                 Burnley           0           1       Manchester United  2023-09-23
+ 48       Nottingham Forest           1           1                 Burnley  2023-09-18
+ 49         AFC Bournemouth           0           0                 Chelsea  2023-09-17
+ 50                 Everton           0           1                 Arsenal  2023-09-17
+ 51 Wolverhampton Wanderers           1           3               Liverpool  2023-09-16
+ 52             Aston Villa           3           1          Crystal Palace  2023-09-16
+ 53                  Fulham           1           0              Luton Town  2023-09-16
+ 54       Manchester United           1           3  Brighton & Hove Albion  2023-09-16
+ 55       Tottenham Hotspur           2           1        Sheffield United  2023-09-16
+ 56         West Ham United           1           3         Manchester City  2023-09-16
+ 57        Newcastle United           1           0               Brentford  2023-09-16
+ 58          Crystal Palace           3           2 Wolverhampton Wanderers  2023-09-03
+ 59               Liverpool           3           0             Aston Villa  2023-09-03
+ 60                 Arsenal           3           1       Manchester United  2023-09-03
+ 61        Sheffield United           2           2                 Everton  2023-09-02
+ 62               Brentford           2           2         AFC Bournemouth  2023-09-02
+ 63                 Burnley           2           5       Tottenham Hotspur  2023-09-02
+ 64                 Chelsea           0           1       Nottingham Forest  2023-09-02
+ 65         Manchester City           5           1                  Fulham  2023-09-02
+ 66  Brighton & Hove Albion           3           1        Newcastle United  2023-09-02
+ 67              Luton Town           1           2         West Ham United  2023-09-01
+ 68       Nottingham Forest           1           1               Brentford  2023-10-01
+ 69                  Fulham           0           2                 Chelsea  2023-10-02
+ 70              Luton Town           1           2                 Burnley  2023-10-03
+ 71              Luton Town           0           1       Tottenham Hotspur  2023-10-07
+ 72                 Burnley           1           4                 Chelsea  2023-10-07
+ 73                 Everton           3           0         AFC Bournemouth  2023-10-07
+ 74                  Fulham           3           1        Sheffield United  2023-10-07
+ 75       Manchester United           2           1               Brentford  2023-10-07
+ 76          Crystal Palace           0           0       Nottingham Forest  2023-10-07
+ 77  Brighton & Hove Albion           2           2               Liverpool  2023-10-08
+ 78         West Ham United           2           2        Newcastle United  2023-10-08
+ 79 Wolverhampton Wanderers           1           1             Aston Villa  2023-10-08
+ 80                 Arsenal           1           0         Manchester City  2023-10-08
+ 81               Liverpool           2           0                 Everton  2023-10-21
+ 82         AFC Bournemouth           1           2 Wolverhampton Wanderers  2023-10-21
+ 83               Brentford           3           0                 Burnley  2023-10-21
+ 84         Manchester City           2           1  Brighton & Hove Albion  2023-10-21
+ 85        Newcastle United           4           0          Crystal Palace  2023-10-21
+ 86       Nottingham Forest           2           2              Luton Town  2023-10-21
+ 87                 Chelsea           2           2                 Arsenal  2023-10-21
+ 88        Sheffield United           1           2       Manchester United  2023-10-21
+ 89             Aston Villa           4           1         West Ham United  2023-10-22
+ 90       Tottenham Hotspur           2           0                  Fulham  2023-10-23
+ 91          Crystal Palace           1           2       Tottenham Hotspur  2023-10-27
+ 92                 Chelsea           0           2               Brentford  2023-10-28
+ 93                 Arsenal           5           0        Sheffield United  2023-10-28
+ 94         AFC Bournemouth           2           1                 Burnley  2023-10-28
+ 95 Wolverhampton Wanderers           2           2        Newcastle United  2023-10-28
+ 96         West Ham United           0           1                 Everton  2023-10-29
+ 97             Aston Villa           3           1              Luton Town  2023-10-29
+ 98  Brighton & Hove Albion           1           1                  Fulham  2023-10-29
+ 99               Liverpool           3           0       Nottingham Forest  2023-10-29
+100       Manchester United           0           3         Manchester City  2023-10-29
+101                  Fulham           0           1       Manchester United  2023-11-04
+103                 Burnley           0           2          Crystal Palace  2023-11-04
+104                 Everton           1           1  Brighton & Hove Albion  2023-11-04
+105         Manchester City           6           1         AFC Bournemouth  2023-11-04
+106        Sheffield United           2           1 Wolverhampton Wanderers  2023-11-04
+107        Newcastle United           1           0                 Arsenal  2023-11-04
+108       Nottingham Forest           2           0             Aston Villa  2023-11-05
+109              Luton Town           1           1               Liverpool  2023-11-05
+111               Brentford           3           2         West Ham United  2023-11-04

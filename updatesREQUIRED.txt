@@ -1,0 +1,8 @@
+updates for node js and nbconvert
+
+jupyter labextension install @jupyterlab/mathjax3-extension
+jupyter labextension install @jupyter-widgets/jupyterlab-manager
+jupyter labextension install @krassowski/jupyterlab-lsp
+jupyter labextension install @myst-nb/jupyterlab-myst
+jupyter labextension install jupyterlab-jupytext
+

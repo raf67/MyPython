@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "PHP SCRIPT TO CREATE HTML",
+  "description": "PHP SCRIPT TO CREATE HTML",
+  "url": "https://richardfrancis.info/MyPython/lfc_stats_2020-21.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2024-03-02T10:25:01.771891",
+  "identifier": "lfc_stats_2020-21",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

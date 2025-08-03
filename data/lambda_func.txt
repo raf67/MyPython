@@ -1,0 +1,10 @@
+from collections import Counter
+import pandas as pd
+
+my_list = [1, 2, 3, 4, 1, 4, 1]
+counter = Counter(my_list)
+
+df = pd.DataFrame({'col': my_list})
+df['count'] = df['col'].apply(lambda x: counter[x])
+
+print(df)

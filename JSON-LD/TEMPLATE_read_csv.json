@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "TEMPLATE_read_csv",
+  "description": "TEMPLATE_read_csv",
+  "url": "https://richardfrancis.info/MyPython/TEMPLATE_read_csv.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2023-11-07T17:38:02.954461",
+  "identifier": "TEMPLATE_read_csv",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

@@ -1,0 +1,101 @@
+Result Date,Home Team,Home Score,Away Score,Away Team,date,fixture date,month,day,Pld,W,D,L,GD,Pts
+Sunday 27 August,Burnley,1,3,Aston Villa,2023-08-27,2023-08-27,8,27,1,0,0,1,-2,0
+Sunday 27 August,Sheffield United,1,2,Manchester City,2023-08-27,2023-08-27,8,27,1,0,0,1,-1,0
+Sunday 27 August,Newcastle United,1,2,Liverpool,2023-08-27,2023-08-27,8,27,1,0,0,1,-1,0
+Saturday 26 August,AFC Bournemouth,0,2,Tottenham Hotspur,2023-08-26,2023-08-26,8,26,1,0,0,1,-2,0
+Saturday 26 August,Arsenal,2,2,Fulham,2023-08-26,2023-08-26,8,26,1,0,1,0,0,1
+Saturday 26 August,Brentford,1,1,Crystal Palace,2023-08-26,2023-08-26,8,26,1,0,1,0,0,1
+Saturday 26 August,Everton,0,1,Wolverhampton Wanderers,2023-08-26,2023-08-26,8,26,1,0,0,1,-1,0
+Saturday 26 August,Manchester United,3,2,Nottingham Forest,2023-08-26,2023-08-26,8,26,1,1,0,0,1,3
+Saturday 26 August,Brighton & Hove Albion,1,3,West Ham United,2023-08-26,2023-08-26,8,26,1,0,0,1,-2,0
+Friday 25 August,Chelsea,3,0,Luton Town,2023-08-25,2023-08-25,8,25,1,1,0,0,3,3
+Monday 21 August,Crystal Palace,0,1,Arsenal,2023-08-21,2023-08-21,8,21,1,0,0,1,-1,0
+Sunday 20 August,Aston Villa,4,0,Everton,2023-08-20,2023-08-20,8,20,1,1,0,0,4,3
+Sunday 20 August,West Ham United,3,1,Chelsea,2023-08-20,2023-08-20,8,20,1,1,0,0,2,3
+Saturday 19 August,Fulham,0,3,Brentford,2023-08-19,2023-08-19,8,19,1,0,0,1,-3,0
+Saturday 19 August,Liverpool,3,1,AFC Bournemouth,2023-08-19,2023-08-19,8,19,1,1,0,0,2,3
+Saturday 19 August,Wolverhampton Wanderers,1,4,Brighton & Hove Albion,2023-08-19,2023-08-19,8,19,1,0,0,1,-3,0
+Saturday 19 August,Tottenham Hotspur,2,0,Manchester United,2023-08-19,2023-08-19,8,19,1,1,0,0,2,3
+Saturday 19 August,Manchester City,1,0,Newcastle United,2023-08-19,2023-08-19,8,19,1,1,0,0,1,3
+Friday 18 August,Nottingham Forest,2,1,Sheffield United,2023-08-18,2023-08-18,8,18,1,1,0,0,1,3
+Monday 14 August,Manchester United,1,0,Wolverhampton Wanderers,2023-08-14,2023-08-14,8,14,1,1,0,0,1,3
+Sunday 13 August,Brentford,2,2,Tottenham Hotspur,2023-08-13,2023-08-13,8,13,1,0,1,0,0,1
+Sunday 13 August,Chelsea,1,1,Liverpool,2023-08-13,2023-08-13,8,13,1,0,1,0,0,1
+Saturday 12 August,Arsenal,2,1,Nottingham Forest,2023-08-12,2023-08-12,8,12,1,1,0,0,1,3
+Saturday 12 August,AFC Bournemouth,1,1,West Ham United,2023-08-12,2023-08-12,8,12,1,0,1,0,0,1
+Saturday 12 August,Brighton & Hove Albion,4,1,Luton Town,2023-08-12,2023-08-12,8,12,1,1,0,0,3,3
+Saturday 12 August,Everton,0,1,Fulham,2023-08-12,2023-08-12,8,12,1,0,0,1,-1,0
+Saturday 12 August,Sheffield United,0,1,Crystal Palace,2023-08-12,2023-08-12,8,12,1,0,0,1,-1,0
+Saturday 12 August,Newcastle United,5,1,Aston Villa,2023-08-12,2023-08-12,8,12,1,1,0,0,4,3
+Friday 11 August,Burnley,0,3,Manchester City,2023-08-11,2023-08-11,8,11,1,0,0,1,-3,0
+Saturday 30 September,Aston Villa,6,1,Brighton & Hove Albion,2023-09-30,2023-09-30,9,30,1,1,0,0,5,3
+Saturday 30 September,AFC Bournemouth,0,4,Arsenal,2023-09-30,2023-09-30,9,30,1,0,0,1,-4,0
+Saturday 30 September,Everton,1,2,Luton Town,2023-09-30,2023-09-30,9,30,1,0,0,1,-1,0
+Saturday 30 September,Manchester United,0,1,Crystal Palace,2023-09-30,2023-09-30,9,30,1,0,0,1,-1,0
+Saturday 30 September,Newcastle United,2,0,Burnley,2023-09-30,2023-09-30,9,30,1,1,0,0,2,3
+Saturday 30 September,West Ham United,2,0,Sheffield United,2023-09-30,2023-09-30,9,30,1,1,0,0,2,3
+Saturday 30 September,Wolverhampton Wanderers,2,1,Manchester City,2023-09-30,2023-09-30,9,30,1,1,0,0,1,3
+Saturday 30 September,Tottenham Hotspur,2,1,Liverpool,2023-09-30,2023-09-30,9,30,1,1,0,0,1,3
+Sunday 24 September,Arsenal,2,2,Tottenham Hotspur,2023-09-24,2023-09-24,9,24,1,0,1,0,0,1
+Sunday 24 September,Brighton & Hove Albion,3,1,AFC Bournemouth,2023-09-24,2023-09-24,9,24,1,1,0,0,2,3
+Sunday 24 September,Chelsea,0,1,Aston Villa,2023-09-24,2023-09-24,9,24,1,0,0,1,-1,0
+Sunday 24 September,Liverpool,3,1,West Ham United,2023-09-24,2023-09-24,9,24,1,1,0,0,2,3
+Sunday 24 September,Sheffield United,0,8,Newcastle United,2023-09-24,2023-09-24,9,24,1,0,0,1,-8,0
+Saturday 23 September,Crystal Palace,0,0,Fulham,2023-09-23,2023-09-23,9,23,1,0,1,0,0,1
+Saturday 23 September,Luton Town,1,1,Wolverhampton Wanderers,2023-09-23,2023-09-23,9,23,1,0,1,0,0,1
+Saturday 23 September,Manchester City,2,0,Nottingham Forest,2023-09-23,2023-09-23,9,23,1,1,0,0,2,3
+Saturday 23 September,Brentford,1,3,Everton,2023-09-23,2023-09-23,9,23,1,0,0,1,-2,0
+Saturday 23 September,Burnley,0,1,Manchester United,2023-09-23,2023-09-23,9,23,1,0,0,1,-1,0
+Monday 18 September,Nottingham Forest,1,1,Burnley,2023-09-18,2023-09-18,9,18,1,0,1,0,0,1
+Sunday 17 September,AFC Bournemouth,0,0,Chelsea,2023-09-17,2023-09-17,9,17,1,0,1,0,0,1
+Sunday 17 September,Everton,0,1,Arsenal,2023-09-17,2023-09-17,9,17,1,0,0,1,-1,0
+Saturday 16 September,Wolverhampton Wanderers,1,3,Liverpool,2023-09-16,2023-09-16,9,16,1,0,0,1,-2,0
+Saturday 16 September,Aston Villa,3,1,Crystal Palace,2023-09-16,2023-09-16,9,16,1,1,0,0,2,3
+Saturday 16 September,Fulham,1,0,Luton Town,2023-09-16,2023-09-16,9,16,1,1,0,0,1,3
+Saturday 16 September,Manchester United,1,3,Brighton & Hove Albion,2023-09-16,2023-09-16,9,16,1,0,0,1,-2,0
+Saturday 16 September,Tottenham Hotspur,2,1,Sheffield United,2023-09-16,2023-09-16,9,16,1,1,0,0,1,3
+Saturday 16 September,West Ham United,1,3,Manchester City,2023-09-16,2023-09-16,9,16,1,0,0,1,-2,0
+Saturday 16 September,Newcastle United,1,0,Brentford,2023-09-16,2023-09-16,9,16,1,1,0,0,1,3
+Sunday 3 September,Crystal Palace,3,2,Wolverhampton Wanderers,2023-09-03,2023-09-03,9,3,1,1,0,0,1,3
+Sunday 3 September,Liverpool,3,0,Aston Villa,2023-09-03,2023-09-03,9,3,1,1,0,0,3,3
+Sunday 3 September,Arsenal,3,1,Manchester United,2023-09-03,2023-09-03,9,3,1,1,0,0,2,3
+Saturday 2 September,Sheffield United,2,2,Everton,2023-09-02,2023-09-02,9,2,1,0,1,0,0,1
+Saturday 2 September,Brentford,2,2,AFC Bournemouth,2023-09-02,2023-09-02,9,2,1,0,1,0,0,1
+Saturday 2 September,Burnley,2,5,Tottenham Hotspur,2023-09-02,2023-09-02,9,2,1,0,0,1,-3,0
+Saturday 2 September,Chelsea,0,1,Nottingham Forest,2023-09-02,2023-09-02,9,2,1,0,0,1,-1,0
+Saturday 2 September,Manchester City,5,1,Fulham,2023-09-02,2023-09-02,9,2,1,1,0,0,4,3
+Saturday 2 September,Brighton & Hove Albion,3,1,Newcastle United,2023-09-02,2023-09-02,9,2,1,1,0,0,2,3
+Friday 1 September,Luton Town,1,2,West Ham United,2023-09-01,2023-09-01,9,1,1,0,0,1,-1,0
+Sunday 29 October,West Ham United,0,1,Everton,2023-10-29,2023-10-29,10,29,1,0,0,1,-1,0
+Sunday 29 October,Aston Villa,3,1,Luton Town,2023-10-29,2023-10-29,10,29,1,1,0,0,2,3
+Sunday 29 October,Brighton & Hove Albion,1,1,Fulham,2023-10-29,2023-10-29,10,29,1,0,1,0,0,1
+Sunday 29 October,Liverpool,3,0,Nottingham Forest,2023-10-29,2023-10-29,10,29,1,1,0,0,3,3
+Sunday 29 October,Manchester United,0,3,Manchester City,2023-10-29,2023-10-29,10,29,1,0,0,1,-3,0
+Saturday 28 October,Chelsea,0,2,Brentford,2023-10-28,2023-10-28,10,28,1,0,0,1,-2,0
+Saturday 28 October,Arsenal,5,0,Sheffield United,2023-10-28,2023-10-28,10,28,1,1,0,0,5,3
+Saturday 28 October,AFC Bournemouth,2,1,Burnley,2023-10-28,2023-10-28,10,28,1,1,0,0,1,3
+Saturday 28 October,Wolverhampton Wanderers,2,2,Newcastle United,2023-10-28,2023-10-28,10,28,1,0,1,0,0,1
+Friday 27 October,Crystal Palace,1,2,Tottenham Hotspur,2023-10-27,2023-10-27,10,27,1,0,0,1,-1,0
+Monday 23 October,Tottenham Hotspur,2,0,Fulham,2023-10-23,2023-10-23,10,23,1,1,0,0,2,3
+Sunday 22 October,Aston Villa,4,1,West Ham United,2023-10-22,2023-10-22,10,22,1,1,0,0,3,3
+Saturday 21 October,Liverpool,2,0,Everton,2023-10-21,2023-10-21,10,21,1,1,0,0,2,3
+Saturday 21 October,AFC Bournemouth,1,2,Wolverhampton Wanderers,2023-10-21,2023-10-21,10,21,1,0,0,1,-1,0
+Saturday 21 October,Brentford,3,0,Burnley,2023-10-21,2023-10-21,10,21,1,1,0,0,3,3
+Saturday 21 October,Manchester City,2,1,Brighton & Hove Albion,2023-10-21,2023-10-21,10,21,1,1,0,0,1,3
+Saturday 21 October,Newcastle United,4,0,Crystal Palace,2023-10-21,2023-10-21,10,21,1,1,0,0,4,3
+Saturday 21 October,Nottingham Forest,2,2,Luton Town,2023-10-21,2023-10-21,10,21,1,0,1,0,0,1
+Saturday 21 October,Chelsea,2,2,Arsenal,2023-10-21,2023-10-21,10,21,1,0,1,0,0,1
+Saturday 21 October,Sheffield United,1,2,Manchester United,2023-10-21,2023-10-21,10,21,1,0,0,1,-1,0
+Sunday 8 October,Brighton & Hove Albion,2,2,Liverpool,2023-10-08,2023-10-08,10,8,1,0,1,0,0,1
+Sunday 8 October,West Ham United,2,2,Newcastle United,2023-10-08,2023-10-08,10,8,1,0,1,0,0,1
+Sunday 8 October,Wolverhampton Wanderers,1,1,Aston Villa,2023-10-08,2023-10-08,10,8,1,0,1,0,0,1
+Sunday 8 October,Arsenal,1,0,Manchester City,2023-10-08,2023-10-08,10,8,1,1,0,0,1,3
+Saturday 7 October,Luton Town,0,1,Tottenham Hotspur,2023-10-07,2023-10-07,10,7,1,0,0,1,-1,0
+Saturday 7 October,Burnley,1,4,Chelsea,2023-10-07,2023-10-07,10,7,1,0,0,1,-3,0
+Saturday 7 October,Everton,3,0,AFC Bournemouth,2023-10-07,2023-10-07,10,7,1,1,0,0,3,3
+Saturday 7 October,Fulham,3,1,Sheffield United,2023-10-07,2023-10-07,10,7,1,1,0,0,2,3
+Saturday 7 October,Manchester United,2,1,Brentford,2023-10-07,2023-10-07,10,7,1,1,0,0,1,3
+Saturday 7 October,Crystal Palace,0,0,Nottingham Forest,2023-10-07,2023-10-07,10,7,1,0,1,0,0,1
+Tuesday 3 October,Luton Town,1,2,Burnley,2023-10-03,2023-10-03,10,3,1,0,0,1,-1,0
+Monday 2 October,Fulham,0,2,Chelsea,2023-10-02,2023-10-02,10,2,1,0,0,1,-2,0
+Sunday 1 October,Nottingham Forest,1,1,Brentford,2023-10-01,2023-10-01,10,1,1,0,1,0,0,1

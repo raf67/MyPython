@@ -1,0 +1,22 @@
+3,2023-08-12,Arsenal,2,1,Nottingham Forest
+19,2023-08-21,Crystal Palace,0,1,Arsenal
+23,2023-08-26,Arsenal,2,2,Fulham
+38,2023-09-03,Arsenal,3,1,Manchester United
+47,2023-09-17,Everton,0,1,Arsenal
+59,2023-09-24,Arsenal,2,2,Tottenham Hotspur
+66,2023-09-30,AFC Bournemouth,0,4,Arsenal
+77,2023-10-08,Arsenal,1,0,Manchester City
+87,2023-10-21,Chelsea,2,2,Arsenal
+94,2023-10-28,Arsenal,5,0,Sheffield United
+102,2023-11-04,Newcastle United,1,0,Arsenal
+112,2023-11-11,Arsenal,3,1,Burnley
+121,2023-11-25,Brentford,0,1,Arsenal
+135,2023-12-02,Arsenal,2,1,Wolverhampton Wanderers
+142,2023-12-05,Luton Town,3,4,Arsenal
+156,2023-12-09,Aston Villa,1,0,Arsenal
+168,2023-12-17,Arsenal,2,0,Brighton & Hove Albion
+177,2023-12-23,Liverpool,1,1,Arsenal
+188,2023-12-28,Arsenal,0,2,West Ham United
+196,2023-12-31,Fulham,2,1,Arsenal
+211,2024-01-20,Arsenal,5,0,Crystal Palace
+203,2024-01-30,Nottingham Forest,1,2,Arsenal

@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "script to fit the date column in your dataframe to the print code",
+  "description": "script to fit the date column in your dataframe to the print code",
+  "url": "https://richardfrancis.info/MyPython/TEMPLATE_print_BBC.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2023-11-12T06:31:30.344068",
+  "identifier": "TEMPLATE_print_BBC",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

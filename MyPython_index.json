@@ -1,0 +1,1354 @@
+{
+  "notebooks": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "ai_class_examples_",
+      "description": "ai_class_examples_",
+      "url": "https://richardfrancis.info/MyPython/ai_class_examples_.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-09T11:21:33.474933",
+      "identifier": "ai_class_examples_",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "both fully working",
+      "description": "both fully working",
+      "url": "https://richardfrancis.info/MyPython/almost_perfect.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-12T13:14:01.599701",
+      "identifier": "almost_perfect",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Leveraging api-richardfrancis.info \u2014 Options for Marketing, Business Logic, Google AI Search, Cost Minimisation & Income",
+      "description": "---",
+      "url": "https://richardfrancis.info/MyPython/api-richardfrancis.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2025-07-30T11:43:20.181899",
+      "identifier": "api-richardfrancis",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.info",
+      "description": "richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/away_results.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-10T21:40:28.507367",
+      "identifier": "away_results",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "BigData_fifa",
+      "description": "BigData_fifa",
+      "url": "https://richardfrancis.info/MyPython/BigData_fifa.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-10-31T10:04:18.459995",
+      "identifier": "BigData_fifa",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "A scatter plot that shows the relationship between the home score and the away score:",
+      "description": "A scatter plot that shows the relationship between the home score and the away score:",
+      "url": "https://richardfrancis.info/MyPython/charts_images_.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-11T00:18:15.785441",
+      "identifier": "charts_images_",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "A scatter plot that shows the relationship between the home score and the away score:",
+      "description": "A scatter plot that shows the relationship between the home score and the away score:",
+      "url": "https://richardfrancis.info/MyPython/charts_images_v1.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-11T00:23:13.987591",
+      "identifier": "charts_images_v1",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "both fully working",
+      "description": "both fully working",
+      "url": "https://richardfrancis.info/MyPython/CHART_matplot.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-14T15:58:05.290326",
+      "identifier": "CHART_matplot",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.info",
+      "description": "richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/chart_matplot_example.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-17T23:35:12.184330",
+      "identifier": "chart_matplot_example",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.info",
+      "description": "richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/converted_dates.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-10T13:03:34.738548",
+      "identifier": "converted_dates",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "",
+      "description": "",
+      "url": "https://richardfrancis.info/MyPython/data_science_.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-09T09:02:44.939576",
+      "identifier": "data_science_",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "",
+      "description": "",
+      "url": "https://richardfrancis.info/MyPython/data_science_nba.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-09T16:06:14.282756",
+      "identifier": "data_science_nba",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "datetime_",
+      "description": "datetime_",
+      "url": "https://richardfrancis.info/MyPython/datetime_.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-09T22:41:22.273153",
+      "identifier": "datetime_",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "\ud83d\udda5\ufe0f Device Manifest \u2014 Tower PC (RF Node)",
+      "description": "**Generated**: 2025-07-30  \n**Orchestration Role**: Semantic anchor node for assistant deployment  \n**Audit Source**: Live PowerShell trace + manual specs",
+      "url": "https://richardfrancis.info/MyPython/device_manifest_towerpc.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2025-07-30T10:03:46.384691",
+      "identifier": "device_manifest_towerpc",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Use iloc to capture the section from row 4 to 44",
+      "description": "Use iloc to capture the section from row 4 to 44",
+      "url": "https://richardfrancis.info/MyPython/df_loc.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-10T20:59:01.256405",
+      "identifier": "df_loc",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "formatting",
+      "description": "formatting",
+      "url": "https://richardfrancis.info/MyPython/formatting.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-10T17:30:12.525429",
+      "identifier": "formatting",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.info",
+      "description": "richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/HOME_RESULTS.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-10T21:25:14.339169",
+      "identifier": "HOME_RESULTS",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "create an empty set to store the unique name and email pairs",
+      "description": "create an empty set to store the unique name and email pairs",
+      "url": "https://richardfrancis.info/MyPython/INDEX_pldb.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-14T01:33:59.267506",
+      "identifier": "INDEX_pldb",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "display an audio file",
+      "description": "display an audio file",
+      "url": "https://richardfrancis.info/MyPython/IPYTHON.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-14T01:33:28.909380",
+      "identifier": "IPYTHON",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "jan_v2",
+      "description": "jan_v2",
+      "url": "https://richardfrancis.info/MyPython/jan_v2.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2024-03-02T11:05:26.236116",
+      "identifier": "jan_v2",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "PHP SCRIPT TO CREATE HTML",
+      "description": "PHP SCRIPT TO CREATE HTML",
+      "url": "https://richardfrancis.info/MyPython/lfc_stats_2020-21.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2024-03-02T10:25:01.771891",
+      "identifier": "lfc_stats_2020-21",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Master Loop",
+      "description": "Master Loop",
+      "url": "https://richardfrancis.info/MyPython/master_LOOP.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-12T07:40:42.186626",
+      "identifier": "master_LOOP",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "monthly_insert_mysql",
+      "description": "monthly_insert_mysql",
+      "url": "https://richardfrancis.info/MyPython/monthly_insert_mysql.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2024-03-02T11:14:39.851954",
+      "identifier": "monthly_insert_mysql",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "http://www.richardfrancis.info",
+      "description": "http://www.richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/nov_scrape_bbc.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-18T08:39:05.376401",
+      "identifier": "nov_scrape_bbc",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Load the wave file",
+      "description": "```python\n!pip install mutagen",
+      "url": "https://richardfrancis.info/MyPython/ossie_music_test.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-17T14:35:39.464727",
+      "identifier": "ossie_music_test",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.info",
+      "description": "richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/parsed_results_.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-12T11:26:31.752788",
+      "identifier": "parsed_results_",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.info",
+      "description": "richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/print_html_tbl_v4_.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-10T13:53:26.830130",
+      "identifier": "print_html_tbl_v4_",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.info",
+      "description": "richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/print_html_tbl_v5.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-10T11:17:21.481930",
+      "identifier": "print_html_tbl_v5",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.info",
+      "description": "richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/print_html_tbl_v6.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-10T21:15:53.994328",
+      "identifier": "print_html_tbl_v6",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.info",
+      "description": "richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/print_images_ai.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-11T00:33:05.456465",
+      "identifier": "print_images_ai",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Print",
+      "description": "Print",
+      "url": "https://richardfrancis.info/MyPython/PRINT_plot.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-14T00:02:49.887117",
+      "identifier": "PRINT_plot",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Summary Table",
+      "description": "Generated: 2025-07-30",
+      "url": "https://richardfrancis.info/MyPython/rf-hardware.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2025-07-30T14:44:13.898741",
+      "identifier": "rf-hardware",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Insert list",
+      "description": "Insert list",
+      "url": "https://richardfrancis.info/MyPython/school_db.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-09T11:39:20.887076",
+      "identifier": "school_db",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "scrapeBBC_master_complte",
+      "description": "scrapeBBC_master_complte",
+      "url": "https://richardfrancis.info/MyPython/scrapeBBC_master_complte.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-12T04:03:05.539489",
+      "identifier": "scrapeBBC_master_complte",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "scrapeBBC_master_print",
+      "description": "scrapeBBC_master_print",
+      "url": "https://richardfrancis.info/MyPython/scrapeBBC_master_print.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-12T11:16:46.381641",
+      "identifier": "scrapeBBC_master_print",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "scrapeBBC_master_print_",
+      "description": "scrapeBBC_master_print_",
+      "url": "https://richardfrancis.info/MyPython/scrapeBBC_master_print_.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-16T13:39:08.125180",
+      "identifier": "scrapeBBC_master_print_",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Print everything",
+      "description": "Print everything",
+      "url": "https://richardfrancis.info/MyPython/scrapeBBC_master_print_retrieve_data.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-12T09:26:28.806470",
+      "identifier": "scrapeBBC_master_print_retrieve_data",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.ai - Site Structure Plan",
+      "description": "## Core Services Based on AWS AI Certifications",
+      "url": "https://richardfrancis.info/MyPython/site-structure.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2025-07-30T16:17:05.856534",
+      "identifier": "site-structure",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "stats",
+      "description": "stats",
+      "url": "https://richardfrancis.info/MyPython/stats.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2024-03-01T13:26:36.321572",
+      "identifier": "stats",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.info",
+      "description": "richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/TEMPLATE_.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-12T20:06:58.200860",
+      "identifier": "TEMPLATE_",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "TEMPLATE_chatGPT",
+      "description": "TEMPLATE_chatGPT",
+      "url": "https://richardfrancis.info/MyPython/TEMPLATE_chatGPT.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-08T09:51:58.449647",
+      "identifier": "TEMPLATE_chatGPT",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.info",
+      "description": "richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/TEMPLATE_formatting.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-10T15:03:16.849530",
+      "identifier": "TEMPLATE_formatting",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.info",
+      "description": "richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/TEMPLATE_plot.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-10T01:56:30.625688",
+      "identifier": "TEMPLATE_plot",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "both fully working",
+      "description": "both fully working",
+      "url": "https://richardfrancis.info/MyPython/TEMPLATE_print.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-14T08:20:47.633059",
+      "identifier": "TEMPLATE_print",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "script to fit the date column in your dataframe to the print code",
+      "description": "script to fit the date column in your dataframe to the print code",
+      "url": "https://richardfrancis.info/MyPython/TEMPLATE_print_BBC.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-12T06:31:30.344068",
+      "identifier": "TEMPLATE_print_BBC",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Aarrange date col to index first",
+      "description": "Aarrange date col to index first",
+      "url": "https://richardfrancis.info/MyPython/TEMPLATE_print_BBC_.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-12T13:31:56.981010",
+      "identifier": "TEMPLATE_print_BBC_",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "TEMPLATE_read_csv",
+      "description": "TEMPLATE_read_csv",
+      "url": "https://richardfrancis.info/MyPython/TEMPLATE_read_csv.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-07T17:38:02.954461",
+      "identifier": "TEMPLATE_read_csv",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "richardfrancis.info",
+      "description": "richardfrancis.info",
+      "url": "https://richardfrancis.info/MyPython/TEMPLATE_result_date.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-10T22:02:51.787860",
+      "identifier": "TEMPLATE_result_date",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "future warning!",
+      "description": "future warning!",
+      "url": "https://richardfrancis.info/MyPython/TEMPLATE_to_html.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-13T17:16:07.510875",
+      "identifier": "TEMPLATE_to_html",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "future warning!",
+      "description": "future warning!",
+      "url": "https://richardfrancis.info/MyPython/TEMPLATE_to_sql.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-13T22:19:46.642860",
+      "identifier": "TEMPLATE_to_sql",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "\ud83d\ude80 Key Services & Expertise",
+      "description": "Generated by Amazon Q - 2024\n\nOverview",
+      "url": "https://richardfrancis.info/MyPython/Untitled.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2025-07-30T17:54:52.259536",
+      "identifier": "Untitled",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "future warning!",
+      "description": "future warning!",
+      "url": "https://richardfrancis.info/MyPython/UPDATE_sql.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-14T00:39:12.639172",
+      "identifier": "UPDATE_sql",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Amazon Q",
+      "description": "---",
+      "url": "https://richardfrancis.info/MyPython/vpc.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2025-07-30T10:49:15.807210",
+      "identifier": "vpc",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "weather_styles",
+      "description": "weather_styles",
+      "url": "https://richardfrancis.info/MyPython/weather_styles.ipynb",
+      "keywords": [
+        "documentation",
+        "education",
+        "ipynb",
+        "notebook",
+        "structure"
+      ],
+      "dateModified": "2023-11-10T18:08:45.791020",
+      "identifier": "weather_styles",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Francis",
+        "url": "https://richardfrancis.ai"
+      },
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "MyPython Notebook Archive"
+      }
+    }
+  ]
+}

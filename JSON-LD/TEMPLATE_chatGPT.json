@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "TEMPLATE_chatGPT",
+  "description": "TEMPLATE_chatGPT",
+  "url": "https://richardfrancis.info/MyPython/TEMPLATE_chatGPT.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2023-11-08T09:51:58.449647",
+  "identifier": "TEMPLATE_chatGPT",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

@@ -1,0 +1,13 @@
+SELECT hometeam AS Team,
+       COUNT(*) AS GamesPlayed,
+       SUM(CASE WHEN homescore > awayscore THEN 3
+                WHEN homescore = awayscore THEN 1
+                ELSE 0 END) AS Points,
+       SUM(homescore) AS GoalsFor,
+       SUM(awayscore) AS GoalsAgainst,
+       SUM(CASE WHEN homescore > awayscore THEN 1 ELSE 0 END) AS GamesWon,
+       SUM(CASE WHEN homescore < awayscore THEN 1 ELSE 0 END) AS GamesLost,
+       SUM(CASE WHEN homescore = awayscore THEN 1 ELSE 0 END) AS GamesDrawn
+FROM results_tbl
+GROUP BY hometeam
+ORDER BY Points DESC, GoalsFor DESC, GoalsAgainst ASC;

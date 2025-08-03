@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Leveraging api-richardfrancis.info \u2014 Options for Marketing, Business Logic, Google AI Search, Cost Minimisation & Income",
+  "description": "---",
+  "url": "https://richardfrancis.info/MyPython/api-richardfrancis.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2025-07-30T11:43:20.181899",
+  "identifier": "api-richardfrancis",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

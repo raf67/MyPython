@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "\ud83d\udda5\ufe0f Device Manifest \u2014 Tower PC (RF Node)",
+  "description": "**Generated**: 2025-07-30  \n**Orchestration Role**: Semantic anchor node for assistant deployment  \n**Audit Source**: Live PowerShell trace + manual specs",
+  "url": "https://richardfrancis.info/MyPython/device_manifest_towerpc.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2025-07-30T10:03:46.384691",
+  "identifier": "device_manifest_towerpc",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

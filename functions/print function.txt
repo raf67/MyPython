@@ -1,0 +1,14 @@
+def print_results(filename):
+    df = pd.read_csv(filename)
+
+    # Apply a lambda function to each row of the DataFrame
+    df['points'] = df.apply(lambda row: row['home_score'] + row['aways_core'], axis=1)
+
+    # Apply a numpy function to each element of the DataFrame
+    df['points'] = np.sqrt(df['points'])
+
+    # Print the DataFrame using tabulate
+    print(tabulate(df, headers='keys', tablefmt='psql'))
+
+# Call the function with the filename of the CSV file
+print_results('data/results.csv')

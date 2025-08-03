@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "create an empty set to store the unique name and email pairs",
+  "description": "create an empty set to store the unique name and email pairs",
+  "url": "https://richardfrancis.info/MyPython/INDEX_pldb.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2023-11-14T01:33:59.267506",
+  "identifier": "INDEX_pldb",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

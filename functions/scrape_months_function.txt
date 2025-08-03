@@ -1,0 +1,49 @@
+# build the function
+def scrape_results(date):
+    my_url = f'https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/{date}'
+
+    # Open connection and grab page data
+    uClient = uReq(my_url)
+    page_html = uClient.read()
+    uClient.close()
+
+    # HTML parsing
+    page_soup = soup(page_html, "html.parser")
+
+    # Create lists to store the extracted data
+    result_date = []
+    home_teams = []
+    away_teams = []
+    home_scores = []
+    away_scores = []
+
+    # Find the repeated sections on the webpage
+    sections = page_soup.find_all("div", {"class": "qa-match-block"})
+
+    for section in sections:
+        # Scrape the header date
+        header = section.find("h3").text.strip()
+
+        # Iterate through each result and extract the team names and scores
+        for result in section.find_all("article"):
+            result_date.append(header)
+
+            teams = result.find_all("span", {"class": "gs-u-display-none"})
+            home_teams.append(teams[0].text)
+            away_teams.append(teams[1].text)
+
+            match_score = result.find_all("span", {"class": "sp-c-fixture__number"})
+            home_scores.append(match_score[0].text)
+            away_scores.append(match_score[1].text)
+
+    # Create the Pandas DataFrame
+    data = {
+        "Result Date": result_date,
+        "Home Team": home_teams,
+        "Home Score": home_scores,
+        "Away Score": away_scores,
+        "Away Team": away_teams,
+    }
+
+    df = pd.DataFrame(data)
+    return df

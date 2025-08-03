@@ -1,0 +1,162 @@
+[
+  {
+    "name": "BigData/A-Gentle-Introduction-to-Apache-Spark.pdf",
+    "url": "https://richardfrancis.info/BigData/A-Gentle-Introduction-to-Apache-Spark.pdf"
+  },
+  {
+    "name": "BigData/AWS-Cost-Optimization-Pillar.pdf",
+    "url": "https://richardfrancis.info/BigData/AWS-Cost-Optimization-Pillar.pdf"
+  },
+  {
+    "name": "BigData/AWS-Disaster-Recovery-Architecture.pdf",
+    "url": "https://richardfrancis.info/BigData/AWS-Disaster-Recovery-Architecture.pdf"
+  },
+  {
+    "name": "BigData/AWS-Intro-to-Security-by-Design.pdf",
+    "url": "https://richardfrancis.info/BigData/AWS-Intro-to-Security-by-Design.pdf"
+  },
+  {
+    "name": "BigData/AWS-Operational-Excellence-Pillar.pdf",
+    "url": "https://richardfrancis.info/BigData/AWS-Operational-Excellence-Pillar.pdf"
+  },
+  {
+    "name": "BigData/AWS-Overview.pdf",
+    "url": "https://richardfrancis.info/BigData/AWS-Overview.pdf"
+  },
+  {
+    "name": "BigData/AWS-Performance-Efficiency-Pillar.pdf",
+    "url": "https://richardfrancis.info/BigData/AWS-Performance-Efficiency-Pillar.pdf"
+  },
+  {
+    "name": "BigData/AWS-Reliability-Pillar.pdf",
+    "url": "https://richardfrancis.info/BigData/AWS-Reliability-Pillar.pdf"
+  },
+  {
+    "name": "BigData/AWS-Security-Best-Practices.pdf",
+    "url": "https://richardfrancis.info/BigData/AWS-Security-Best-Practices.pdf"
+  },
+  {
+    "name": "BigData/AWS-Security-Intro.pdf",
+    "url": "https://richardfrancis.info/BigData/AWS-Security-Intro.pdf"
+  },
+  {
+    "name": "BigData/AWS-Security-Pillar.pdf",
+    "url": "https://richardfrancis.info/BigData/AWS-Security-Pillar.pdf"
+  },
+  {
+    "name": "BigData/AWS-Security-whitepaper.pdf",
+    "url": "https://richardfrancis.info/BigData/AWS-Security-whitepaper.pdf"
+  },
+  {
+    "name": "BigData/AWS-Well-Architected-Framework.pdf",
+    "url": "https://richardfrancis.info/BigData/AWS-Well-Architected-Framework.pdf"
+  },
+  {
+    "name": "BigData/AWS-web-hosting-best-practices.pdf",
+    "url": "https://richardfrancis.info/BigData/AWS-web-hosting-best-practices.pdf"
+  },
+  {
+    "name": "BigData/AdvancedAnalysis.pdf",
+    "url": "https://richardfrancis.info/BigData/AdvancedAnalysis.pdf"
+  },
+  {
+    "name": "BigData/Apache-Hive-Essentials.pdf",
+    "url": "https://richardfrancis.info/BigData/Apache-Hive-Essentials.pdf"
+  },
+  {
+    "name": "BigData/ApacheHiveEssentials.pdf",
+    "url": "https://richardfrancis.info/BigData/ApacheHiveEssentials.pdf"
+  },
+  {
+    "name": "BigData/Cloud-Computing.pdf",
+    "url": "https://richardfrancis.info/BigData/Cloud-Computing.pdf"
+  },
+  {
+    "name": "BigData/Cloud-Security-Essentials.pdf",
+    "url": "https://richardfrancis.info/BigData/Cloud-Security-Essentials.pdf"
+  },
+  {
+    "name": "BigData/DataCenterEnergyDemand.pdf",
+    "url": "https://richardfrancis.info/BigData/DataCenterEnergyDemand.pdf"
+  },
+  {
+    "name": "BigData/DeployingHadoopSingleMachine.pdf",
+    "url": "https://richardfrancis.info/BigData/DeployingHadoopSingleMachine.pdf"
+  },
+  {
+    "name": "BigData/DescriptiveStatistics.pdf",
+    "url": "https://richardfrancis.info/BigData/DescriptiveStatistics.pdf"
+  },
+  {
+    "name": "BigData/Graph_Algorithms_Neo4j.pdf",
+    "url": "https://richardfrancis.info/BigData/Graph_Algorithms_Neo4j.pdf"
+  },
+  {
+    "name": "BigData/Lecture1BigDataIntroduction.pdf",
+    "url": "https://richardfrancis.info/BigData/Lecture1BigDataIntroduction.pdf"
+  },
+  {
+    "name": "BigData/Lecture3HadoopMapReduce.pdf",
+    "url": "https://richardfrancis.info/BigData/Lecture3HadoopMapReduce.pdf"
+  },
+  {
+    "name": "BigData/Lecture4Apache Sqoop.pdf",
+    "url": "https://richardfrancis.info/BigData/Lecture4Apache Sqoop.pdf"
+  },
+  {
+    "name": "BigData/Lecture5Apache HIVE.pdf",
+    "url": "https://richardfrancis.info/BigData/Lecture5Apache HIVE.pdf"
+  },
+  {
+    "name": "BigData/Lecture8RDD and DataFrame in Spark.pdf",
+    "url": "https://richardfrancis.info/BigData/Lecture8RDD and DataFrame in Spark.pdf"
+  },
+  {
+    "name": "BigData/Matplotlib.pdf",
+    "url": "https://richardfrancis.info/BigData/Matplotlib.pdf"
+  },
+  {
+    "name": "BigData/OreillyGraphDatabases.pdf",
+    "url": "https://richardfrancis.info/BigData/OreillyGraphDatabases.pdf"
+  },
+  {
+    "name": "BigData/Python Tutorial_ Python Online Course.pdf",
+    "url": "https://richardfrancis.info/BigData/Python Tutorial_ Python Online Course.pdf"
+  },
+  {
+    "name": "BigData/PythonforDataAnalysis.pdf",
+    "url": "https://richardfrancis.info/BigData/PythonforDataAnalysis.pdf"
+  },
+  {
+    "name": "BigData/Tutorial3Apache Sqoop.pdf",
+    "url": "https://richardfrancis.info/BigData/Tutorial3Apache Sqoop.pdf"
+  },
+  {
+    "name": "BigData/Tutorial5KDDCupdataset.pdf",
+    "url": "https://richardfrancis.info/BigData/Tutorial5KDDCupdataset.pdf"
+  },
+  {
+    "name": "BigData/Tutorial8RDDProgrammingPySpark.pdf",
+    "url": "https://richardfrancis.info/BigData/Tutorial8RDDProgrammingPySpark.pdf"
+  },
+  {
+    "name": "BigData/impala-3.2.pdf",
+    "url": "https://richardfrancis.info/BigData/impala-3.2.pdf"
+  },
+  {
+    "name": "BigData/impala.pdf",
+    "url": "https://richardfrancis.info/BigData/impala.pdf"
+  },
+  {
+    "name": "BigData/mapred-tutorial.pdf",
+    "url": "https://richardfrancis.info/BigData/mapred-tutorial.pdf"
+  },
+  {
+    "name": "BigData/mapred_tutorial.pdf",
+    "url": "https://richardfrancis.info/BigData/mapred_tutorial.pdf"
+  },
+  {
+    "name": "BigData/mesos-vs-yarn.pdf",
+    "url": "https://richardfrancis.info/BigData/mesos-vs-yarn.pdf"
+  }
+]

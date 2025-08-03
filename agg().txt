@@ -1,0 +1,23 @@
+The aggregations that work with .agg() include:
+
+Mean - df.agg('mean')
+
+Median - df.agg('median')
+
+Mode - df.agg('mode')
+
+Sum - df.agg('sum')
+
+Count - df.agg('count')
+
+Max - df.agg('max')
+
+Min - df.agg('min')
+
+Standard Deviation - df.agg('std')
+
+Variance - df.agg('var')
+
+Skewness - df.agg('skew')
+
+Kurtosis - df.agg('kurt')

@@ -1,0 +1,1 @@
+myfunc = lambda df: df.assign(W=(df['homescore'] > df['awayscore']).astype(int), D=(df['homescore'] == df['awayscore']).astype(int), L=(df['homescore'] < df['awayscore']).astype(int), GD=(df['homescore'] - df['awayscore']).astype(int), Pld=1, Pts=df['W'] * 3 + df['D'])

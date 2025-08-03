@@ -1,0 +1,381 @@
+,Round,Date,Team 1,goalsT1,goalsT2,Team 2
+0,1,Sat Sep 12 2020,Fulham,0,3,Arsenal
+1,1,Sat Sep 12 2020,Crystal Palace,1,0,Southampton
+2,1,Sat Sep 12 2020,Liverpool,4,3,Leeds United
+3,1,Sat Sep 12 2020,West Ham,0,2,Newcastle Utd
+4,1,Sun Sep 13 2020,West Brom,0,3,Leicester City
+5,1,Sun Sep 13 2020,Tottenham,0,1,Everton
+6,1,Mon Sep 14 2020,Sheffield Utd,0,2,Wolves
+7,1,Mon Sep 14 2020,Brighton,1,3,Chelsea
+8,1,Tue Jan 12 2021(P),Burnley,0,1,Manchester Utd
+9,1,Wed Jan 20 2021(P),Manchester City,2,0,Aston Villa
+10,2,Sat Sep 19 2020,Everton,5,2,West Brom
+11,2,Sat Sep 19 2020,Leeds United,4,3,Fulham
+12,2,Sat Sep 19 2020,Manchester Utd,1,3,Crystal Palace
+13,2,Sat Sep 19 2020,Arsenal,2,1,West Ham
+14,2,Sun Sep 20 2020,Southampton,2,5,Tottenham
+15,2,Sun Sep 20 2020,Newcastle Utd,0,3,Brighton
+16,2,Sun Sep 20 2020,Chelsea,0,2,Liverpool
+17,2,Sun Sep 20 2020,Leicester City,4,2,Burnley
+18,2,Mon Sep 21 2020,Aston Villa,1,0,Sheffield Utd
+19,2,Mon Sep 21 2020,Wolves,1,3,Manchester City
+20,3,Sat Sep 26 2020,Brighton,2,3,Manchester Utd
+21,3,Sat Sep 26 2020,Crystal Palace,1,2,Everton
+22,3,Sat Sep 26 2020,West Brom,3,3,Chelsea
+23,3,Sat Sep 26 2020,Burnley,0,1,Southampton
+24,3,Sun Sep 27 2020,Sheffield Utd,0,1,Leeds United
+25,3,Sun Sep 27 2020,Tottenham,1,1,Newcastle Utd
+26,3,Sun Sep 27 2020,Manchester City,2,5,Leicester City
+27,3,Sun Sep 27 2020,West Ham,4,0,Wolves
+28,3,Mon Sep 28 2020,Fulham,0,3,Aston Villa
+29,3,Mon Sep 28 2020,Liverpool,3,1,Arsenal
+30,4,Sat Oct 03 2020,Chelsea,4,0,Crystal Palace
+31,4,Sat Oct 03 2020,Everton,4,2,Brighton
+32,4,Sat Oct 03 2020,Leeds United,1,1,Manchester City
+33,4,Sat Oct 03 2020,Newcastle Utd,3,1,Burnley
+34,4,Sun Oct 04 2020,Southampton,2,0,West Brom
+35,4,Sun Oct 04 2020,Leicester City,0,3,West Ham
+36,4,Sun Oct 04 2020,Arsenal,2,1,Sheffield Utd
+37,4,Sun Oct 04 2020,Wolves,1,0,Fulham
+38,4,Sun Oct 04 2020,Manchester Utd,1,6,Tottenham
+39,4,Sun Oct 04 2020,Aston Villa,7,2,Liverpool
+40,5,Sat Oct 17 2020,Everton,2,2,Liverpool
+41,5,Sat Oct 17 2020,Chelsea,3,3,Southampton
+42,5,Sat Oct 17 2020,Manchester City,1,0,Arsenal
+43,5,Sat Oct 17 2020,Newcastle Utd,1,4,Manchester Utd
+44,5,Sun Oct 18 2020,Sheffield Utd,1,1,Fulham
+45,5,Sun Oct 18 2020,Crystal Palace,1,1,Brighton
+46,5,Sun Oct 18 2020,Tottenham,3,3,West Ham
+47,5,Sun Oct 18 2020,Leicester City,0,1,Aston Villa
+48,5,Mon Oct 19 2020,West Brom,0,0,Burnley
+49,5,Mon Oct 19 2020,Leeds United,0,1,Wolves
+50,6,Fri Oct 23 2020,Aston Villa,0,3,Leeds United
+51,6,Sat Oct 24 2020,West Ham,1,1,Manchester City
+52,6,Sat Oct 24 2020,Fulham,1,2,Crystal Palace
+53,6,Sat Oct 24 2020,Manchester Utd,0,0,Chelsea
+54,6,Sat Oct 24 2020,Liverpool,2,1,Sheffield Utd
+55,6,Sun Oct 25 2020,Southampton,2,0,Everton
+56,6,Sun Oct 25 2020,Wolves,1,1,Newcastle Utd
+57,6,Sun Oct 25 2020,Arsenal,0,1,Leicester City
+58,6,Mon Oct 26 2020,Brighton,1,1,West Brom
+59,6,Mon Oct 26 2020,Burnley,0,1,Tottenham
+60,7,Fri Oct 30 2020,Wolves,2,0,Crystal Palace
+61,7,Sat Oct 31 2020,Sheffield Utd,0,1,Manchester City
+62,7,Sat Oct 31 2020,Burnley,0,3,Chelsea
+63,7,Sat Oct 31 2020,Liverpool,2,1,West Ham
+64,7,Sun Nov 01 2020,Aston Villa,3,4,Southampton
+65,7,Sun Nov 01 2020,Newcastle Utd,2,1,Everton
+66,7,Sun Nov 01 2020,Manchester Utd,0,1,Arsenal
+67,7,Sun Nov 01 2020,Tottenham,2,1,Brighton
+68,7,Mon Nov 02 2020,Fulham,2,0,West Brom
+69,7,Mon Nov 02 2020,Leeds United,1,4,Leicester City
+70,8,Fri Nov 06 2020,Brighton,0,0,Burnley
+71,8,Fri Nov 06 2020,Southampton,2,0,Newcastle Utd
+72,8,Sat Nov 07 2020,Everton,1,3,Manchester Utd
+73,8,Sat Nov 07 2020,Crystal Palace,4,1,Leeds United
+74,8,Sat Nov 07 2020,Chelsea,4,1,Sheffield Utd
+75,8,Sat Nov 07 2020,West Ham,1,0,Fulham
+76,8,Sun Nov 08 2020,West Brom,0,1,Tottenham
+77,8,Sun Nov 08 2020,Leicester City,1,0,Wolves
+78,8,Sun Nov 08 2020,Manchester City,1,1,Liverpool
+79,8,Sun Nov 08 2020,Arsenal,0,3,Aston Villa
+80,9,Sat Nov 21 2020,Newcastle Utd,0,2,Chelsea
+81,9,Sat Nov 21 2020,Aston Villa,1,2,Brighton
+82,9,Sat Nov 21 2020,Tottenham,2,0,Manchester City
+83,9,Sat Nov 21 2020,Manchester Utd,1,0,West Brom
+84,9,Sun Nov 22 2020,Fulham,2,3,Everton
+85,9,Sun Nov 22 2020,Sheffield Utd,0,1,West Ham
+86,9,Sun Nov 22 2020,Leeds United,0,0,Arsenal
+87,9,Sun Nov 22 2020,Liverpool,3,0,Leicester City
+88,9,Mon Nov 23 2020,Burnley,1,0,Crystal Palace
+89,9,Mon Nov 23 2020,Wolves,1,1,Southampton
+90,10,Fri Nov 27 2020,Crystal Palace,0,2,Newcastle Utd
+91,10,Sat Nov 28 2020,Brighton,1,1,Liverpool
+92,10,Sat Nov 28 2020,Manchester City,5,0,Burnley
+93,10,Sat Nov 28 2020,Everton,0,1,Leeds United
+94,10,Sat Nov 28 2020,West Brom,1,0,Sheffield Utd
+95,10,Sun Nov 29 2020,Southampton,2,3,Manchester Utd
+96,10,Sun Nov 29 2020,Chelsea,0,0,Tottenham
+97,10,Sun Nov 29 2020,Arsenal,1,2,Wolves
+98,10,Mon Nov 30 2020,Leicester City,1,2,Fulham
+99,10,Mon Nov 30 2020,West Ham,2,1,Aston Villa
+100,11,Sat Dec 05 2020,Burnley,1,1,Everton
+101,11,Sat Dec 05 2020,Manchester City,2,0,Fulham
+102,11,Sat Dec 05 2020,West Ham,1,3,Manchester Utd
+103,11,Sat Dec 05 2020,Chelsea,3,1,Leeds United
+104,11,Sun Dec 06 2020,West Brom,1,5,Crystal Palace
+105,11,Sun Dec 06 2020,Sheffield Utd,1,2,Leicester City
+106,11,Sun Dec 06 2020,Tottenham,2,0,Arsenal
+107,11,Sun Dec 06 2020,Liverpool,4,0,Wolves
+108,11,Mon Dec 07 2020,Brighton,1,2,Southampton
+109,11,Sat Jan 23 2021(P),Aston Villa,2,0,Newcastle Utd
+110,12,Fri Dec 11 2020,Leeds United,1,2,West Ham
+111,12,Sat Dec 12 2020,Wolves,0,1,Aston Villa
+112,12,Sat Dec 12 2020,Newcastle Utd,2,1,West Brom
+113,12,Sat Dec 12 2020,Manchester Utd,0,0,Manchester City
+114,12,Sat Dec 12 2020,Everton,1,0,Chelsea
+115,12,Sun Dec 13 2020,Southampton,3,0,Sheffield Utd
+116,12,Sun Dec 13 2020,Crystal Palace,1,1,Tottenham
+117,12,Sun Dec 13 2020,Fulham,1,1,Liverpool
+118,12,Sun Dec 13 2020,Leicester City,3,0,Brighton
+119,12,Sun Dec 13 2020,Arsenal,0,1,Burnley
+120,13,Tue Dec 15 2020,Wolves,2,1,Chelsea
+121,13,Tue Dec 15 2020,Manchester City,1,1,West Brom
+122,13,Wed Dec 16 2020,Arsenal,1,1,Southampton
+123,13,Wed Dec 16 2020,Leicester City,0,2,Everton
+124,13,Wed Dec 16 2020,Leeds United,5,2,Newcastle Utd
+125,13,Wed Dec 16 2020,Liverpool,2,1,Tottenham
+126,13,Wed Dec 16 2020,West Ham,1,1,Crystal Palace
+127,13,Wed Dec 16 2020,Fulham,0,0,Brighton
+128,13,Thu Dec 17 2020,Aston Villa,0,0,Burnley
+129,13,Thu Dec 17 2020,Sheffield Utd,2,3,Manchester Utd
+130,14,Sat Dec 19 2020,Crystal Palace,0,7,Liverpool
+131,14,Sat Dec 19 2020,Southampton,0,1,Manchester City
+132,14,Sat Dec 19 2020,Everton,2,1,Arsenal
+133,14,Sat Dec 19 2020,Newcastle Utd,1,1,Fulham
+134,14,Sun Dec 20 2020,Brighton,1,1,Sheffield Utd
+135,14,Sun Dec 20 2020,Tottenham,0,2,Leicester City
+136,14,Sun Dec 20 2020,Manchester Utd,6,2,Leeds United
+137,14,Sun Dec 20 2020,West Brom,0,3,Aston Villa
+138,14,Mon Dec 21 2020,Burnley,2,1,Wolves
+139,14,Mon Dec 21 2020,Chelsea,3,0,West Ham
+140,15,Sat Dec 26 2020,Leicester City,2,2,Manchester Utd
+141,15,Sat Dec 26 2020,Aston Villa,3,0,Crystal Palace
+142,15,Sat Dec 26 2020,Fulham,0,0,Southampton
+143,15,Sat Dec 26 2020,Arsenal,3,1,Chelsea
+144,15,Sat Dec 26 2020,Sheffield Utd,0,1,Everton
+145,15,Sat Dec 26 2020,Manchester City,2,0,Newcastle Utd
+146,15,Sun Dec 27 2020,Leeds United,1,0,Burnley
+147,15,Sun Dec 27 2020,West Ham,2,2,Brighton
+148,15,Sun Dec 27 2020,Liverpool,1,1,West Brom
+149,15,Sun Dec 27 2020,Wolves,1,1,Tottenham
+150,16,Mon Dec 28 2020,Crystal Palace,1,1,Leicester City
+151,16,Mon Dec 28 2020,Chelsea,1,1,Aston Villa
+152,16,Tue Dec 29 2020,West Brom,0,5,Leeds United
+153,16,Tue Dec 29 2020,Southampton,0,0,West Ham
+154,16,Tue Dec 29 2020,Burnley,1,0,Sheffield Utd
+155,16,Tue Dec 29 2020,Brighton,0,1,Arsenal
+156,16,Tue Dec 29 2020,Manchester Utd,1,0,Wolves
+157,16,Wed Dec 30 2020,Newcastle Utd,0,0,Liverpool
+158,16,Wed Jan 13 2021(P),Tottenham,1,1,Fulham
+159,16,Wed Feb 17 2021(P),Everton,1,3,Manchester City
+160,17,Fri Jan 01 2021,Everton,0,1,West Ham
+161,17,Fri Jan 01 2021,Manchester Utd,2,1,Aston Villa
+162,17,Sat Jan 02 2021,Tottenham,3,0,Leeds United
+163,17,Sat Jan 02 2021,Crystal Palace,2,0,Sheffield Utd
+164,17,Sat Jan 02 2021,Brighton,3,3,Wolves
+165,17,Sat Jan 02 2021,West Brom,0,4,Arsenal
+166,17,Sun Jan 03 2021,Newcastle Utd,1,2,Leicester City
+167,17,Sun Jan 03 2021,Chelsea,1,3,Manchester City
+168,17,Mon Jan 04 2021,Southampton,1,0,Liverpool
+169,17,Wed Feb 17 2021(P),Burnley,1,1,Fulham
+170,18,Tue Jan 12 2021,Sheffield Utd,1,0,Newcastle Utd
+171,18,Tue Jan 12 2021,Wolves,1,2,Everton
+172,18,Wed Jan 13 2021,Manchester City,1,0,Brighton
+173,18,Thu Jan 14 2021,Arsenal,0,0,Crystal Palace
+174,18,Tue Jan 19 2021,West Ham,2,1,West Brom
+175,18,Tue Jan 19 2021,Leicester City,2,0,Chelsea
+176,18,Wed Jan 20 2021,Fulham,1,2,Manchester Utd
+177,18,Thu Jan 21 2021,Liverpool,0,1,Burnley
+178,18,Tue Feb 23 2021(P),Leeds United,3,0,Southampton
+179,18,Sun Mar 21 2021(P),Aston Villa,0,2,Tottenham
+180,19,Sat Jan 16 2021,Wolves,2,3,West Brom
+181,19,Sat Jan 16 2021,West Ham,1,0,Burnley
+182,19,Sat Jan 16 2021,Leeds United,0,1,Brighton
+183,19,Sat Jan 16 2021,Fulham,0,1,Chelsea
+184,19,Sat Jan 16 2021,Leicester City,2,0,Southampton
+185,19,Sun Jan 17 2021,Sheffield Utd,1,3,Tottenham
+186,19,Sun Jan 17 2021,Liverpool,0,0,Manchester Utd
+187,19,Sun Jan 17 2021,Manchester City,4,0,Crystal Palace
+188,19,Mon Jan 18 2021,Arsenal,3,0,Newcastle Utd
+189,19,Thu May 13 2021(P),Aston Villa,0,0,Everton
+190,20,Tue Jan 26 2021,Newcastle Utd,1,2,Leeds United
+191,20,Tue Jan 26 2021,Crystal Palace,2,3,West Ham
+192,20,Tue Jan 26 2021,West Brom,0,5,Manchester City
+193,20,Tue Jan 26 2021,Southampton,1,3,Arsenal
+194,20,Wed Jan 27 2021,Chelsea,0,0,Wolves
+195,20,Wed Jan 27 2021,Burnley,3,2,Aston Villa
+196,20,Wed Jan 27 2021,Brighton,0,0,Fulham
+197,20,Wed Jan 27 2021,Everton,1,1,Leicester City
+198,20,Wed Jan 27 2021,Manchester Utd,1,2,Sheffield Utd
+199,20,Thu Jan 28 2021,Tottenham,1,3,Liverpool
+200,21,Sat Jan 30 2021,Everton,0,2,Newcastle Utd
+201,21,Sat Jan 30 2021,Crystal Palace,1,0,Wolves
+202,21,Sat Jan 30 2021,Manchester City,1,0,Sheffield Utd
+203,21,Sat Jan 30 2021,West Brom,2,2,Fulham
+204,21,Sat Jan 30 2021,Arsenal,0,0,Manchester Utd
+205,21,Sat Jan 30 2021,Southampton,0,1,Aston Villa
+206,21,Sun Jan 31 2021,Chelsea,2,0,Burnley
+207,21,Sun Jan 31 2021,Leicester City,1,3,Leeds United
+208,21,Sun Jan 31 2021,West Ham,1,3,Liverpool
+209,21,Sun Jan 31 2021,Brighton,1,0,Tottenham
+210,22,Tue Feb 02 2021,Sheffield Utd,2,1,West Brom
+211,22,Tue Feb 02 2021,Wolves,2,1,Arsenal
+212,22,Tue Feb 02 2021,Manchester Utd,9,0,Southampton
+213,22,Tue Feb 02 2021,Newcastle Utd,1,2,Crystal Palace
+214,22,Wed Feb 03 2021,Burnley,0,2,Manchester City
+215,22,Wed Feb 03 2021,Fulham,0,2,Leicester City
+216,22,Wed Feb 03 2021,Leeds United,1,2,Everton
+217,22,Wed Feb 03 2021,Liverpool,0,1,Brighton
+218,22,Wed Feb 03 2021,Aston Villa,1,3,West Ham
+219,22,Thu Feb 04 2021,Tottenham,0,1,Chelsea
+220,23,Sat Feb 06 2021,Aston Villa,1,0,Arsenal
+221,23,Sat Feb 06 2021,Burnley,1,1,Brighton
+222,23,Sat Feb 06 2021,Newcastle Utd,3,2,Southampton
+223,23,Sat Feb 06 2021,Fulham,0,0,West Ham
+224,23,Sat Feb 06 2021,Manchester Utd,3,3,Everton
+225,23,Sun Feb 07 2021,Tottenham,2,0,West Brom
+226,23,Sun Feb 07 2021,Wolves,0,0,Leicester City
+227,23,Sun Feb 07 2021,Liverpool,1,4,Manchester City
+228,23,Sun Feb 07 2021,Sheffield Utd,1,2,Chelsea
+229,23,Mon Feb 08 2021,Leeds United,2,0,Crystal Palace
+230,24,Sat Feb 13 2021,Leicester City,3,1,Liverpool
+231,24,Sat Feb 13 2021,Crystal Palace,0,3,Burnley
+232,24,Sat Feb 13 2021,Manchester City,3,0,Tottenham
+233,24,Sat Feb 13 2021,Brighton,0,0,Aston Villa
+234,24,Sun Feb 14 2021,Southampton,1,2,Wolves
+235,24,Sun Feb 14 2021,West Brom,1,1,Manchester Utd
+236,24,Sun Feb 14 2021,Arsenal,4,2,Leeds United
+237,24,Sun Feb 14 2021,Everton,0,2,Fulham
+238,24,Mon Feb 15 2021,West Ham,3,0,Sheffield Utd
+239,24,Mon Feb 15 2021,Chelsea,2,0,Newcastle Utd
+240,25,Fri Feb 19 2021,Wolves,1,0,Leeds United
+241,25,Sat Feb 20 2021,Southampton,1,1,Chelsea
+242,25,Sat Feb 20 2021,Burnley,0,0,West Brom
+243,25,Sat Feb 20 2021,Liverpool,0,2,Everton
+244,25,Sat Feb 20 2021,Fulham,1,0,Sheffield Utd
+245,25,Sun Feb 21 2021,West Ham,2,1,Tottenham
+246,25,Sun Feb 21 2021,Aston Villa,1,2,Leicester City
+247,25,Sun Feb 21 2021,Arsenal,0,1,Manchester City
+248,25,Sun Feb 21 2021,Manchester Utd,3,1,Newcastle Utd
+249,25,Mon Feb 22 2021,Brighton,1,2,Crystal Palace
+250,26,Sat Feb 27 2021,Manchester City,2,1,West Ham
+251,26,Sat Feb 27 2021,West Brom,1,0,Brighton
+252,26,Sat Feb 27 2021,Leeds United,0,1,Aston Villa
+253,26,Sat Feb 27 2021,Newcastle Utd,1,1,Wolves
+254,26,Sun Feb 28 2021,Crystal Palace,0,0,Fulham
+255,26,Sun Feb 28 2021,Leicester City,1,3,Arsenal
+256,26,Sun Feb 28 2021,Tottenham,4,0,Burnley
+257,26,Sun Feb 28 2021,Chelsea,0,0,Manchester Utd
+258,26,Sun Feb 28 2021,Sheffield Utd,0,2,Liverpool
+259,26,Mon Mar 01 2021,Everton,1,0,Southampton
+260,27,Sat Mar 06 2021,Burnley,1,1,Arsenal
+261,27,Sat Mar 06 2021,Sheffield Utd,0,2,Southampton
+262,27,Sat Mar 06 2021,Aston Villa,0,0,Wolves
+263,27,Sat Mar 06 2021,Brighton,1,2,Leicester City
+264,27,Sun Mar 07 2021,West Brom,0,0,Newcastle Utd
+265,27,Sun Mar 07 2021,Liverpool,0,1,Fulham
+266,27,Sun Mar 07 2021,Manchester City,0,2,Manchester Utd
+267,27,Sun Mar 07 2021,Tottenham,4,1,Crystal Palace
+268,27,Mon Mar 08 2021,Chelsea,2,0,Everton
+269,27,Mon Mar 08 2021,West Ham,2,0,Leeds United
+270,28,Fri Mar 12 2021,Newcastle Utd,1,1,Aston Villa
+271,28,Sat Mar 13 2021,Leeds United,0,0,Chelsea
+272,28,Sat Mar 13 2021,Crystal Palace,1,0,West Brom
+273,28,Sat Mar 13 2021,Everton,1,2,Burnley
+274,28,Sat Mar 13 2021,Fulham,0,3,Manchester City
+275,28,Sun Mar 14 2021,Southampton,1,2,Brighton
+276,28,Sun Mar 14 2021,Leicester City,5,0,Sheffield Utd
+277,28,Sun Mar 14 2021,Arsenal,2,1,Tottenham
+278,28,Sun Mar 14 2021,Manchester Utd,1,0,West Ham
+279,28,Mon Mar 15 2021,Wolves,0,1,Liverpool
+280,29,Tue Mar 02 2021,Manchester City,4,1,Wolves
+281,29,Wed Mar 03 2021,Sheffield Utd,1,0,Aston Villa
+282,29,Wed Mar 03 2021,Burnley,1,1,Leicester City
+283,29,Wed Mar 03 2021,Crystal Palace,0,0,Manchester Utd
+284,29,Thu Mar 04 2021,West Brom,0,1,Everton
+285,29,Thu Mar 04 2021,Liverpool,0,1,Chelsea
+286,29,Fri Mar 19 2021,Fulham,1,2,Leeds United
+287,29,Sat Mar 20 2021,Brighton,3,0,Newcastle Utd
+288,29,Sun Mar 21 2021,West Ham,3,3,Arsenal
+289,29,Wed Apr 21 2021(P),Tottenham,2,1,Southampton
+290,30,Sat Apr 03 2021,Chelsea,2,5,West Brom
+291,30,Sat Apr 03 2021,Leeds United,2,1,Sheffield Utd
+292,30,Sat Apr 03 2021,Leicester City,0,2,Manchester City
+293,30,Sat Apr 03 2021,Arsenal,0,3,Liverpool
+294,30,Sun Apr 04 2021,Southampton,3,2,Burnley
+295,30,Sun Apr 04 2021,Newcastle Utd,2,2,Tottenham
+296,30,Sun Apr 04 2021,Aston Villa,3,1,Fulham
+297,30,Sun Apr 04 2021,Manchester Utd,2,1,Brighton
+298,30,Mon Apr 05 2021,Everton,1,1,Crystal Palace
+299,30,Mon Apr 05 2021,Wolves,2,3,West Ham
+300,31,Fri Apr 09 2021,Fulham,0,1,Wolves
+301,31,Sat Apr 10 2021,Manchester City,1,2,Leeds United
+302,31,Sat Apr 10 2021,Liverpool,2,1,Aston Villa
+303,31,Sat Apr 10 2021,Crystal Palace,1,4,Chelsea
+304,31,Sun Apr 11 2021,Burnley,1,2,Newcastle Utd
+305,31,Sun Apr 11 2021,West Ham,3,2,Leicester City
+306,31,Sun Apr 11 2021,Tottenham,1,3,Manchester Utd
+307,31,Sun Apr 11 2021,Sheffield Utd,0,3,Arsenal
+308,31,Mon Apr 12 2021,West Brom,3,0,Southampton
+309,31,Mon Apr 12 2021,Brighton,0,0,Everton
+310,32,Fri Apr 16 2021,Everton,2,2,Tottenham
+311,32,Sat Apr 17 2021,Newcastle Utd,3,2,West Ham
+312,32,Sat Apr 17 2021,Wolves,1,0,Sheffield Utd
+313,32,Sun Apr 18 2021,Arsenal,1,1,Fulham
+314,32,Sun Apr 18 2021,Manchester Utd,3,1,Burnley
+315,32,Mon Apr 19 2021,Leeds United,1,1,Liverpool
+316,32,Tue Apr 20 2021,Chelsea,0,0,Brighton
+317,32,Wed Apr 21 2021,Aston Villa,1,2,Manchester City
+318,32,Thu Apr 22 2021,Leicester City,3,0,West Brom
+319,32,Tue May 11 2021(P),Southampton,3,1,Crystal Palace
+320,33,Thu Mar 04 2021,Fulham,0,1,Tottenham
+321,33,Wed Mar 10 2021,Manchester City,5,2,Southampton
+322,33,Fri Apr 23 2021,Arsenal,0,1,Everton
+323,33,Sat Apr 24 2021,Liverpool,1,1,Newcastle Utd
+324,33,Sat Apr 24 2021,West Ham,0,1,Chelsea
+325,33,Sat Apr 24 2021,Sheffield Utd,1,0,Brighton
+326,33,Sun Apr 25 2021,Wolves,0,4,Burnley
+327,33,Sun Apr 25 2021,Leeds United,0,0,Manchester Utd
+328,33,Sun Apr 25 2021,Aston Villa,2,2,West Brom
+329,33,Mon Apr 26 2021,Leicester City,2,1,Crystal Palace
+330,34,Fri Apr 30 2021,Southampton,1,1,Leicester City
+331,34,Sat May 01 2021,Crystal Palace,0,2,Manchester City
+332,34,Sat May 01 2021,Brighton,2,0,Leeds United
+333,34,Sat May 01 2021,Chelsea,2,0,Fulham
+334,34,Sat May 01 2021,Everton,1,2,Aston Villa
+335,34,Sun May 02 2021,Newcastle Utd,0,2,Arsenal
+336,34,Sun May 02 2021,Tottenham,4,0,Sheffield Utd
+337,34,Mon May 03 2021,West Brom,1,1,Wolves
+338,34,Mon May 03 2021,Burnley,1,2,West Ham
+339,34,Thu May 13 2021(P),Manchester Utd,2,4,Liverpool
+340,35,Fri May 07 2021,Leicester City,2,4,Newcastle Utd
+341,35,Sat May 08 2021,Leeds United,3,1,Tottenham
+342,35,Sat May 08 2021,Sheffield Utd,0,2,Crystal Palace
+343,35,Sat May 08 2021,Manchester City,1,2,Chelsea
+344,35,Sat May 08 2021,Liverpool,2,0,Southampton
+345,35,Sun May 09 2021,Wolves,2,1,Brighton
+346,35,Sun May 09 2021,Aston Villa,1,3,Manchester Utd
+347,35,Sun May 09 2021,West Ham,0,1,Everton
+348,35,Sun May 09 2021,Arsenal,3,1,West Brom
+349,35,Mon May 10 2021,Fulham,0,2,Burnley
+350,36,Tue May 11 2021,Manchester Utd,1,2,Leicester City
+351,36,Wed May 12 2021,Chelsea,0,1,Arsenal
+352,36,Fri May 14 2021,Newcastle Utd,3,4,Manchester City
+353,36,Sat May 15 2021,Burnley,0,4,Leeds United
+354,36,Sat May 15 2021,Southampton,3,1,Fulham
+355,36,Sat May 15 2021,Brighton,1,1,West Ham
+356,36,Sun May 16 2021,Crystal Palace,3,2,Aston Villa
+357,36,Sun May 16 2021,Tottenham,2,0,Wolves
+358,36,Sun May 16 2021,West Brom,1,2,Liverpool
+359,36,Sun May 16 2021,Everton,0,1,Sheffield Utd
+360,37,Tue May 18 2021,Manchester Utd,1,1,Fulham
+361,37,Tue May 18 2021,Southampton,0,2,Leeds United
+362,37,Tue May 18 2021,Brighton,3,2,Manchester City
+363,37,Tue May 18 2021,Chelsea,2,1,Leicester City
+364,37,Wed May 19 2021,Newcastle Utd,1,0,Sheffield Utd
+365,37,Wed May 19 2021,Tottenham,1,2,Aston Villa
+366,37,Wed May 19 2021,Everton,1,0,Wolves
+367,37,Wed May 19 2021,Crystal Palace,1,3,Arsenal
+368,37,Wed May 19 2021,Burnley,0,3,Liverpool
+369,37,Wed May 19 2021,West Brom,1,3,West Ham
+370,38,Sun May 23 2021,Aston Villa,2,1,Chelsea
+371,38,Sun May 23 2021,Leicester City,2,4,Tottenham
+372,38,Sun May 23 2021,Manchester City,5,0,Everton
+373,38,Sun May 23 2021,Sheffield Utd,1,0,Burnley
+374,38,Sun May 23 2021,Wolves,1,2,Manchester Utd
+375,38,Sun May 23 2021,West Ham,3,0,Southampton
+376,38,Sun May 23 2021,Leeds United,3,1,West Brom
+377,38,Sun May 23 2021,Arsenal,2,0,Brighton
+378,38,Sun May 23 2021,Liverpool,2,0,Crystal Palace
+379,38,Sun May 23 2021,Fulham,0,2,Newcastle Utd

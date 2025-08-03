@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "A scatter plot that shows the relationship between the home score and the away score:",
+  "description": "A scatter plot that shows the relationship between the home score and the away score:",
+  "url": "https://richardfrancis.info/MyPython/charts_images_.ipynb",
+  "keywords": [
+    "documentation",
+    "education",
+    "ipynb",
+    "notebook",
+    "structure"
+  ],
+  "dateModified": "2023-11-11T00:18:15.785441",
+  "identifier": "charts_images_",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Francis",
+    "url": "https://richardfrancis.ai"
+  },
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "MyPython Notebook Archive"
+  }
+}

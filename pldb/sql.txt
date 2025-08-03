@@ -1,0 +1,19 @@
+select * from results where hometeam or awayteam = 'Manchester City';
+SELECT * INTO OUTFILE '2023_pldb.csv' FIELDS TERMINATED BY ',' FROM results ORDER BY resultdate ASC;
+mysqldump -u root pldb23 results_results --order-by="resultdate asc" > 2023_results.sql
+
+SELECT * FROM results_results ORDER BY resultdate ASC INTO OUTFILE '2023_results.sql';
+
+LOAD DATA INFILE 'c:/xampp/2023_pldb.csv' INTO TABLE results_results FIELDS TERMINATED BY ',' LINES TERMINATED BY '\n';
+
+
+delete from results_results where id=2197
+update results_results set 
+
+INSERT INTO results_results (resultdate, hometeam, homescore, awayscore, awayteam)
+VALUES ('2024-01-02', 'West Ham United', 0, 0, 'Brighton & Hove Albion');
+VALUES ('2024-01-01', 'Liverpool', 4, 2, 'Newcastle United');
+
+
+
+

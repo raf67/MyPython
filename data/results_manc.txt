@@ -1,0 +1,21 @@
+1,2023-08-11,Burnley,0,3,Manchester City
+15,2023-08-19,Manchester City,1,0,Newcastle United
+27,2023-08-27,Sheffield United,1,2,Manchester City
+33,2023-09-02,Manchester City,5,1,Fulham
+41,2023-09-16,West Ham United,1,3,Manchester City
+52,2023-09-23,Manchester City,2,0,Nottingham Forest
+60,2023-09-30,Wolverhampton Wanderers,2,1,Manchester City
+77,2023-10-08,Arsenal,1,0,Manchester City
+84,2023-10-21,Manchester City,2,1,Brighton & Hove Albion
+96,2023-10-29,Manchester United,0,3,Manchester City
+104,2023-11-04,Manchester City,6,1,AFC Bournemouth
+120,2023-11-12,Chelsea,4,4,Manchester City
+125,2023-11-25,Manchester City,1,1,Liverpool
+140,2023-12-03,Manchester City,3,3,Tottenham Hotspur
+143,2023-12-06,Aston Villa,1,0,Manchester City
+160,2023-12-10,Luton Town,1,2,Manchester City
+164,2023-12-16,Manchester City,2,2,Crystal Palace
+184,2023-12-27,Everton,1,3,Manchester City
+191,2023-12-30,Manchester City,2,0,Sheffield United
+216,2024-01-13,Newcastle United,2,3,Manchester City
+200,2024-01-31,Manchester City,3,1,Burnley

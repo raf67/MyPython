@@ -1,0 +1,144 @@
+kinds of objects
+soup = BeautifulSoup('<b class="boldest">Extremely bold</b>')
+tag = soup.b
+type(tag)
+# <class 'bs4.element.Tag'>
+
+
+tag.name
+# u'b'
+
+
+tag.name = "blockquote"
+tag
+# <blockquote class="boldest">Extremely bold</blockquote>
+
+
+tag['id']
+# u'boldest'
+
+
+tag.attrs
+# {u'id': 'boldest'}
+
+
+tag['id'] = 'verybold'
+tag['another-attribute'] = 1
+tag
+# <b another-attribute="1" id="verybold"></b>
+
+del tag['id']
+del tag['another-attribute']
+tag
+# <b></b>
+
+tag['id']
+# KeyError: 'id'
+print(tag.get('id'))
+# None
+
+
+css_soup = BeautifulSoup('<p class="body"></p>')
+css_soup.p['class']
+# ["body"]
+
+css_soup = BeautifulSoup('<p class="body strikeout"></p>')
+css_soup.p['class']
+# ["body", "strikeout"]
+
+
+id_soup = BeautifulSoup('<p id="my id"></p>')
+id_soup.p['id']
+# 'my id'
+
+
+rel_soup = BeautifulSoup('<p>Back to the <a rel="index">homepage</a></p>')
+rel_soup.a['rel']
+# ['index']
+rel_soup.a['rel'] = ['index', 'contents']
+print(rel_soup.p)
+# <p>Back to the <a rel="index contents">homepage</a></p>
+
+
+no_list_soup = BeautifulSoup('<p class="body strikeout"></p>', 'html', multi_valued_attributes=None)
+no_list_soup.p['class']
+# u'body strikeout'
+
+
+id_soup.p.get_attribute_list('id')
+# ["my id"]
+
+
+xml_soup = BeautifulSoup('<p class="body strikeout"></p>', 'xml')
+xml_soup.p['class']
+# u'body strikeout'
+
+
+class_is_multi= { '*' : 'class'}
+xml_soup = BeautifulSoup('<p class="body strikeout"></p>', 'xml', multi_valued_attributes=class_is_multi)
+xml_soup.p['class']
+# [u'body', u'strikeout']
+
+
+from bs4.builder import builder_registry
+builder_registry.lookup('html').DEFAULT_CDATA_LIST_ATTRIBUTES
+
+
+tag.string
+# u'Extremely bold'
+type(tag.string)
+# <class 'bs4.element.NavigableString'>
+
+
+unicode_string = unicode(tag.string)
+unicode_string
+# u'Extremely bold'
+type(unicode_string)
+# <type 'unicode'>
+
+
+tag.string.replace_with("No longer bold")
+tag
+# <blockquote>No longer bold</blockquote>
+
+
+doc = BeautifulSoup("<document><content/>INSERT FOOTER HERE</document", "xml")
+footer = BeautifulSoup("<footer>Here's the footer</footer>", "xml")
+doc.find(text="INSERT FOOTER HERE").replace_with(footer)
+# u'INSERT FOOTER HERE'
+print(doc)
+# <?xml version="1.0" encoding="utf-8"?>
+# <document><content/><footer>Here's the footer</footer></document>
+
+
+soup.name
+# u'[document]'
+
+
+markup = "<b><!--Hey, buddy. Want to buy a used parser?--></b>"
+soup = BeautifulSoup(markup)
+comment = soup.b.string
+type(comment)
+# <class 'bs4.element.Comment'>
+
+
+comment
+# u'Hey, buddy. Want to buy a used parser'
+
+
+print(soup.b.prettify())
+# <b>
+#  <!--Hey, buddy. Want to buy a used parser?-->
+# </b>
+
+
+from bs4 import CData
+cdata = CData("A CDATA block")
+comment.replace_with(cdata)
+
+print(soup.b.prettify())
+# <b>
+#  <![CDATA[A CDATA block]]>
+# </b>
+
+
